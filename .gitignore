@@ -1,0 +1,4 @@
+data/**
+target/
+news-db-guide.md
+*.log
